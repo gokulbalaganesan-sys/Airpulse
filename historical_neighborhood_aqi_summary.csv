@@ -1,0 +1,4 @@
+﻿zone_id,zone_name,historical_idw_rows,pollutants_estimated,first_estimate_utc,last_estimate_utc,aqi_timestamp_rows,valid_aqi_rows,insufficient_aqi_rows
+Z01,North Market,89140,6,2025-02-18 20:00:00+00:00,2026-12-16 14:00:00+00:00,14485,14452,33
+Z02,East Park,89140,6,2025-02-18 20:00:00+00:00,2026-12-16 14:00:00+00:00,14485,14452,33
+Z03,South Gate,89140,6,2025-02-18 20:00:00+00:00,2026-12-16 14:00:00+00:00,14485,14452,33
